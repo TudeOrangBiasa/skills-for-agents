@@ -1,5 +1,23 @@
 # skills-for-agents
 
+## 1.0.0
+
+### Major Changes
+
+- [#245](https://github.com/TudeOrangBiasa/skills-for-agents/pull/245) [`11c4e1b`](https://github.com/TudeOrangBiasa/skills-for-agents/commit/11c4e1bcc008bd21dc24366578a211844076c6d2) Thanks [@TudeOrangBiasa](https://github.com/TudeOrangBiasa)! - Replace the local skill set with a verbatim vendor of pstack-claude at pin `1ab6b82`: 68 skills plus 4 agents. Deletes all 26 local skills, the alias table, and the local QA suites that tested them. BREAKING: skill names, router, triage, Gates, and setup flows now follow upstream; reinstall skills after upgrading.
+
+### Patch Changes
+
+- [`72e53ba`](https://github.com/TudeOrangBiasa/skills-for-agents/commit/72e53baab46a93aaa0f9aa2f8d60cf4eac7aa1eb) Thanks [@TudeOrangBiasa](https://github.com/TudeOrangBiasa)! - Close two multi-collaborator gaps found in the Remindly sessions: plan-interview must write kept terms and decisions to `GLOSSARY.md` and `docs/adr/` (or hand to `learn-reflect`) before closing so interviews do not evaporate with the chat, and whips triage intake must claim an issue by self-assigning plus re-reading before any work so parallel runners never double-pick one ticket.
+
+- [`7866e26`](https://github.com/TudeOrangBiasa/skills-for-agents/commit/7866e26d6e9c59aedefb869781582af038bac8d3) Thanks [@TudeOrangBiasa](https://github.com/TudeOrangBiasa)! - Pull the pstack project-playbook mechanism at pin `1ab6b82`: new `whips/playbooks/project-playbooks.md` (extends/when authoring, checker before applying), new `whips/scripts/check-playbooks.mjs` (checking logic upstream-verbatim), delegation discipline appended to `whips/playbooks/orchestrate.md` (verbatim standing orders, no resume-chain, closed review gate without an independent reviewer), plus a COOKBOOK trigger row and the upstream-map pull record.
+
+- [`788353c`](https://github.com/TudeOrangBiasa/skills-for-agents/commit/788353cdb9490fa727ee723fd2e3a2d8262d497c) Thanks [@TudeOrangBiasa](https://github.com/TudeOrangBiasa)! - Prove setup and triage runs with machine output. `setup-repo` gains a Definition of Done (git status shows the new files, label list shows the vocabulary, AGENTS.md block greps present). The `verifier.md` template gains a `Gates:` proof block. Triage ripen ends with a per-state count table, intake verifies collaborator membership before claiming, and the whips `Gates:` line covers a secrets scan of the diff.
+
+- [`72a266d`](https://github.com/TudeOrangBiasa/skills-for-agents/commit/72a266d2f0983cbbfe1b7ec655871ace194b2c8b) Thanks [@TudeOrangBiasa](https://github.com/TudeOrangBiasa)! - Make routing visible and setup complete by default. `guide` gains a Triggers section (situation to skill) with the full catalog pointer in COOKBOOK. Whips names the routed skill and playbook first in every reply. `setup-repo` scaffolds the PR template and issue templates matching the ripen brief, wires the verifier now unless the user defers, and fails its Definition of done without them. `review-prose` ports the upstream mode-content, sentence, and PR-body rules.
+
+- [`4631a4a`](https://github.com/TudeOrangBiasa/skills-for-agents/commit/4631a4a688721f624d7a8d5b187bb3969f23a88a) Thanks [@TudeOrangBiasa](https://github.com/TudeOrangBiasa)! - Whips self-enforcing prose gates: every reply must end with a `Gates:` line naming each gate run and its result (unslop, nocomment, verifier), so a skipped gate is visible instead of silent. Trigger prose trimmed to compensate; no behavior change to the gates themselves.
+
 ## 0.11.0
 
 ### Minor Changes
